@@ -10474,7 +10474,7 @@
 	)
 	(global_label "CLINK_DAT"
 		(shape input)
-		(at 273.05 119.38 90)
+		(at 270.51 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10484,7 +10484,7 @@
 		)
 		(uuid "1339751f-cb67-44fc-9851-14872ce400cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.05 106.5976 90)
+			(at 270.51 106.3557 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10518,29 +10518,29 @@
 	)
 	(global_label "Wifi_CLKREQ#"
 		(shape input)
-		(at 265.43 119.38 90)
+		(at 275.59 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "182119aa-6a36-4ffc-9fdd-9e8396ab55ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 103.4529 90)
+			(at 275.59 148.0071 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "COEX1"
 		(shape input)
-		(at 267.97 119.38 90)
+		(at 265.43 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10550,7 +10550,7 @@
 		)
 		(uuid "1ca9679a-f797-474f-98be-572df3671f10")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 110.2263 90)
+			(at 265.43 110.2263 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10562,22 +10562,22 @@
 	)
 	(global_label "Reserved64"
 		(shape input)
-		(at 262.89 132.08 270)
+		(at 262.89 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "1f31f24c-4803-48ce-9ca0-6db5fcb5b16b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 149.7004 90)
+			(at 262.89 110.2263 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -10694,7 +10694,7 @@
 	)
 	(global_label "COEX3"
 		(shape input)
-		(at 270.51 119.38 90)
+		(at 267.97 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10704,7 +10704,7 @@
 		)
 		(uuid "35b3bbaf-23bc-4067-8ff5-4ca8cb36cb2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 270.51 110.2263 90)
+			(at 267.97 106.5976 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10892,7 +10892,7 @@
 	)
 	(global_label "WiGig_CLKREQ#"
 		(shape input)
-		(at 262.89 119.38 90)
+		(at 260.35 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10902,7 +10902,7 @@
 		)
 		(uuid "47cb2b88-3a23-4939-9c5b-22c2e255b344")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 105.5091 90)
+			(at 260.35 101.7596 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11266,7 +11266,7 @@
 	)
 	(global_label "Card_SMALERT#"
 		(shape input)
-		(at 265.43 132.08 270)
+		(at 262.89 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11276,7 +11276,7 @@
 		)
 		(uuid "7bb90f06-38d0-48f5-8c29-9b747c4dc743")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 149.8212 90)
+			(at 262.89 145.9509 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11376,7 +11376,7 @@
 	)
 	(global_label "CLINK_CLK"
 		(shape input)
-		(at 273.05 132.08 270)
+		(at 270.51 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11386,7 +11386,7 @@
 		)
 		(uuid "8d2c0f25-0e49-4b07-b0df-65c1262144d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.05 145.1043 90)
+			(at 270.51 141.2337 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11706,7 +11706,7 @@
 	)
 	(global_label "PCIe_B12"
 		(shape input)
-		(at 260.35 119.38 90)
+		(at 275.59 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11716,7 +11716,7 @@
 		)
 		(uuid "b3c9659a-c70e-4fd0-9994-67aebfca6d51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 260.35 107.5048 90)
+			(at 275.59 107.5048 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11772,7 +11772,7 @@
 	)
 	(global_label "CLINK_RST#"
 		(shape input)
-		(at 275.59 132.08 270)
+		(at 273.05 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11782,7 +11782,7 @@
 		)
 		(uuid "b5a95d8d-ecf4-4020-aaaf-df02d3259e61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.59 146.2533 90)
+			(at 273.05 146.2533 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11794,7 +11794,7 @@
 	)
 	(global_label "SUSCLK"
 		(shape input)
-		(at 267.97 132.08 270)
+		(at 265.43 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11804,7 +11804,7 @@
 		)
 		(uuid "b5c2acf4-044b-4057-a805-b6b3de9442ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 142.3828 90)
+			(at 265.43 149.8212 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11948,7 +11948,7 @@
 	)
 	(global_label "MLDIR_Sense"
 		(shape input)
-		(at 275.59 119.38 90)
+		(at 273.05 119.38 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11958,7 +11958,7 @@
 		)
 		(uuid "c4c570da-ade8-4643-99d1-0da41fbe65ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.59 104.2391 90)
+			(at 273.05 105.2067 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12080,7 +12080,7 @@
 	)
 	(global_label "COEX2"
 		(shape input)
-		(at 270.51 132.08 270)
+		(at 267.97 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12090,7 +12090,7 @@
 		)
 		(uuid "d1b44a3a-c54b-404b-90a1-dbba6a4e3abb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 270.51 141.2337 90)
+			(at 267.97 142.3828 90)
 			(effects
 				(font
 					(size 1.27 1.27)
