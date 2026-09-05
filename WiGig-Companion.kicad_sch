@@ -6151,7 +6151,7 @@
 	(text_box "Bluetooth USB-C uplink"
 		(exclude_from_sim no)
 		(at 13.97 135.89 0)
-		(size 87.63 60.96)
+		(size 88.9 60.96)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0.254)
@@ -6623,6 +6623,12 @@
 		(uuid "d00f161b-5bac-470e-8449-cb55b5b7b5f4")
 	)
 	(junction
+		(at 96.52 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d14bd674-ffb6-4acc-b42b-794fa522a149")
+	)
+	(junction
 		(at 43.18 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6994,6 +7000,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 156.21) (xy 96.52 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c28137-7f08-4bdd-a994-888e4c1508ad")
+	)
+	(wire
+		(pts
 			(xy 44.45 105.41) (xy 41.91 105.41)
 		)
 		(stroke
@@ -7071,6 +7087,16 @@
 			(type default)
 		)
 		(uuid "17d9f519-5266-4cde-a358-38c692c185af")
+	)
+	(wire
+		(pts
+			(xy 87.63 158.75) (xy 96.52 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18252486-ecee-45ec-9fbf-f9fec3c87631")
 	)
 	(wire
 		(pts
@@ -17541,6 +17567,75 @@
 			(project ""
 				(path "/c2f0a649-53ae-4212-a0ae-0cd3358a54ca"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 96.52 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cc0ee8d1-08f0-4351-ace9-4af5b8ce28d0")
+		(property "Reference" "C27"
+			(at 97.155 151.765 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 97.155 155.575 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 96.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 96.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 96.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cb53b660-5256-4e00-95b5-5b2d04c973d5")
+		)
+		(pin "1"
+			(uuid "dc2a4f25-224c-449f-8c57-36c5044e42b0")
+		)
+		(instances
+			(project "WiGig-Companion"
+				(path "/c2f0a649-53ae-4212-a0ae-0cd3358a54ca"
+					(reference "C27")
 					(unit 1)
 				)
 			)
