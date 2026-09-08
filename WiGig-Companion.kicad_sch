@@ -16442,7 +16442,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9eb25eb1-e656-4571-9932-3aaa130ee9c0")
 		(property "Reference" "C19"
 			(at 71.755 151.765 0)
@@ -17579,7 +17579,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cc0ee8d1-08f0-4351-ace9-4af5b8ce28d0")
 		(property "Reference" "C27"
 			(at 97.155 151.765 0)
@@ -17713,7 +17713,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d449d3db-3e35-421b-83d9-a1eacc53fac8")
 		(property "Reference" "C20"
 			(at 76.835 151.765 0)
