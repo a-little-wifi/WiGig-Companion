@@ -17462,16 +17462,15 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x08_Top_Bottom")
-		(at 267.97 127 90)
+		(at 270.51 124.46 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cb8652cb-b5a3-4ddf-98c0-1536972184c1")
 		(property "Reference" "J6"
-			(at 257.81 124.4599 90)
+			(at 280.67 127.0001 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17480,7 +17479,7 @@
 			)
 		)
 		(property "Value" "random_stuff"
-			(at 257.81 126.9999 90)
+			(at 280.67 124.4601 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17489,7 +17488,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
-			(at 267.97 127 0)
+			(at 270.51 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17498,7 +17497,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 267.97 127 0)
+			(at 270.51 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17507,7 +17506,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 267.97 127 0)
+			(at 270.51 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
