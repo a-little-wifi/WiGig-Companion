@@ -12907,7 +12907,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "0c612d7f-4e10-4cf3-b18a-339a7cb5c067")
 		(property "Reference" "R12"
 			(at 52.07 156.21 90)
@@ -13310,7 +13310,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "103f9e8b-e06b-4c1e-bd56-3b2a17883566")
 		(property "Reference" "R11"
 			(at 52.07 153.67 90)

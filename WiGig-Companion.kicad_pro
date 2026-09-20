@@ -512,7 +512,7 @@
         "diff_pair_width": 0.149,
         "microvia_diameter": 0.1,
         "microvia_drill": 0.1,
-        "name": "DP",
+        "name": "DP-95.29/50.01Ω-3313",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
@@ -526,7 +526,7 @@
         "diff_pair_width": 0.15,
         "microvia_diameter": 0.1,
         "microvia_drill": 0.1,
-        "name": "PCIe",
+        "name": "PCIe-84.63/49.82Ω-3313",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
@@ -542,19 +542,19 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "PCIe",
+        "netclass": "PCIe-84.63/49.82Ω-3313",
         "pattern": "*PCIe*"
       },
       {
-        "netclass": "PCIe",
+        "netclass": "PCIe-84.63/49.82Ω-3313",
         "pattern": "*Refclk*"
       },
       {
-        "netclass": "PCIe",
+        "netclass": "PCIe-84.63/49.82Ω-3313",
         "pattern": "*USB*"
       },
       {
-        "netclass": "DP",
+        "netclass": "DP-95.29/50.01Ω-3313",
         "pattern": "DP*"
       }
     ]
