@@ -5140,8 +5140,8 @@
 			(uuid "60906b28-e335-4d45-b784-21910b32da09")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.1)
 				)
 			)
 		)
