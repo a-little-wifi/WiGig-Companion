@@ -17061,7 +17061,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB3_A_Molex_48393-001"
+		(property "Footprint" "A-my-stuff:USB3-A-2mountpoints_USB3.0-A-TH_HC-USB3.0-L168-ZJ"
 			(at 33.02 105.41 0)
 			(effects
 				(font
