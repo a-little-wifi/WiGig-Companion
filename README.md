@@ -89,7 +89,7 @@ With this adapter you should be able to use any of Intel's A-key WiGig cards wit
 
 ```THANK YOU FOR APPRECIATING```  
 ```THIS```  
-```little wifi  ACTIVITY!!```  
+```little wifi ACTIVITY!!```  
 
 ====================================  
 
@@ -97,7 +97,7 @@ With this adapter you should be able to use any of Intel's A-key WiGig cards wit
 - 
 - 
 
-Complementary companion cube is provided for potential WiGig cable strain relief.  
+Complementary Weighted Companion Cube is provided for potential WiGig cable strain relief.  
 
 Currently untested, pending fabrication and testing.
 
