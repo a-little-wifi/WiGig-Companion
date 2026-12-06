@@ -12,79 +12,80 @@ With this adapter you should be able to use any of Intel's A-key WiGig cards wit
 
 ====================================  
 
-`Design Subjective Assessment Report:`  
-This was a triumph  
-I'm making a note here:  
-HUGE SUCCESS  
-It's hard to overstate  
-my satisfaction  
-A Little Wifi  
-I do what I must  
-because I can  
-For the good of all of us  
-Bring hardware back from the dead  
+```Design Subjective Assessment Report:```  
 
-But there's no sense crying  
-over every mistake  
-You just keep on trying  
-till you run every trace  
-And the research gets done  
-And you fab the next run  
-For the hardware that is  
-still alive  
+`This was a triumph`  
+`I'm making a note here:`  
+`HUGE SUCCESS`  
+`It's hard to overstate`  
+`my satisfaction`  
+`A Little Wifi`  
+`I do what I must`  
+`because I can`  
+`For the good of all of us`  
+`Bring hardware back from the dead`  
 
-I am kind of angry.  
-I'm feeling so annoyed right now.  
-Because these things are obsolete.  
-And useless.  
-They killed this neat standard.  
-And made it all proprietary.  
-As I learned about this stuff  
-I thought it was so damn cool!  
-Now these parts and traces  
-make a beautiful line.  
-Adapting the signals.  
-Use old hardware just fine.  
-So I'm GLaD I burned out.  
-Think of all we learned about  
-all the hardware that is  
-still alive.  
+`But there's no sense crying`  
+`over every mistake`  
+`You just keep on trying`  
+`till you run every trace`  
+`And the research gets done`  
+`And you fab the next run`  
+`For the hardware that is`  
+`still alive`  
 
-Go ahead and leave me.  
-I think I prefer to stay behind.  
-Maybe you'll find someone else  
-to help you.  
-Maybe Lenovo  
-THAT WAS A JOKE. HAHA. FAT CHANCE.  
-Anyway, old stuff is great.  
-I'm having the time of my life.  
-Look at me still talking  
-when there's design to do.  
-When I look out there,  
-it makes me GLaD I'm not you.  
-I've experiments to run.  
-There is research to be done.  
-On the hardware that is  
-still alive.  
+`I am kind of angry.`  
+`I'm feeling so annoyed right now.`  
+`Because these things are obsolete.`  
+`And useless.`  
+`They killed this neat standard.`  
+`And made it all proprietary.`  
+`As I learned about this stuff`  
+`I thought it was so damn cool!`  
+`Now these parts and traces`  
+`make a beautiful line.`  
+`Adapting the signals.`  
+`Use old hardware just fine.`  
+`So I'm GLaD I burned out.`  
+`Think of all we learned about`  
+`all the hardware that is`  
+`still alive.`  
 
-PS: And believe me it is  
-still alive.  
-PPS: I do research to keep it  
-still alive.  
-PPPS: It feels fantastic that it's  
-still alive.  
+`Go ahead and leave me.`  
+`I think I prefer to stay behind.`  
+`Maybe you'll find someone else`  
+`to help you.`  
+`Maybe Lenovo...`  
+`THAT WAS A JOKE. HAHA. FAT CHANCE.`  
+`Anyway, old stuff is great.`  
+`I'm having the time of my life.`  
+`Look at me still talking`  
+`when there's design to do.`  
+`When I look out there,`  
+`it makes me GLaD I'm not you.`  
+`I've experiments to run.`  
+`There is research to be done.`  
+`On the hardware that is`  
+`still alive.`  
 
-FINAL THOUGHT:  
-While you're dying it'll be  
-still alive.  
+`PS: And believe me it is`  
+`still alive.`  
+`PPS: I do research to keep it`  
+`still alive.`  
+`PPPS: It feels fantastic that it's`  
+`still alive.`  
 
-FINAL THOUGHT PS:  
-And when you're dead it will be  
-still alive.
+`FINAL THOUGHT:`  
+`While you're dying it'll be`  
+`still alive.`  
 
-still alive.
+`FINAL THOUGHT PS:`  
+`And when you're dead it will be`  
+`still alive.`  
 
-STILL ALIVE.
+`still alive.`  
+
+`STILL ALIVE.`  
 
 ```THANK YOU FOR APPRECIATING```  
 ```THIS```  
