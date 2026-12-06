@@ -108,7 +108,7 @@ Currently untested, pending fabrication and testing.
 - PCIe x1 uplink to WiGig function
 - DisplayPort input for WiGig
 - PCIe x1 uplink to WiFi function via USB3 type-a plug compatible with common mining riser pinout
-- USB-C 2.0 uplink for BlueTooth function
+- USB-C 2.0 uplink for Bluetooth function
 - Wireless power control switches
 - GPIO breakout
 

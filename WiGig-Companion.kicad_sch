@@ -6663,6 +6663,10 @@
 		(uuid "1299210b-cb55-40e5-b33a-d3701ff6be6f")
 	)
 	(no_connect
+		(at 60.96 29.21)
+		(uuid "1dd3da11-6ed1-4586-a967-0cb8e2190bdd")
+	)
+	(no_connect
 		(at 50.8 177.8)
 		(uuid "50e2b29e-f847-48f1-99d3-74a29d94c2c3")
 	)
