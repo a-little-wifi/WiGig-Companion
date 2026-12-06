@@ -14,25 +14,25 @@ With this adapter you should be able to use any of Intel's A-key WiGig cards wit
 
 ```Design Subjective Assessment Report:```  
 
-`This was a triumph`  
+`This was a triumph.`  
 `I'm making a note here:`  
-`HUGE SUCCESS`  
+`HUGE SUCCESS.`  
 `It's hard to overstate`  
-`my satisfaction`  
+`my satisfaction.`  
 `A Little Wifi`  
 `I do what I must`  
-`because I can`  
-`For the good of all of us`  
-`Bring hardware back from the dead`  
+`because I can.`  
+`For the good of all of us.`  
+`Bring hardware back from the dead.`  
 
 `But there's no sense crying`  
-`over every mistake`  
+`over every mistake.`  
 `You just keep on trying`  
-`till you run every trace`  
-`And the research gets done`  
-`And you fab the next run`  
+`till you run every trace.`  
+`And the research gets done.`  
+`And you fab the next run.`  
 `For the hardware that is`  
-`still alive`  
+`still alive.`  
 
 `I am kind of angry.`  
 `I'm feeling so annoyed right now.`  
