@@ -120,6 +120,7 @@ Currently untested, pending fabrication and testing.
 | 17265    | 10041R        |
 | 18260    | 10041R/10042R |
 | 18265    | 10101R        |
+| ?????    | 20052R        |
 
 
 <!--
